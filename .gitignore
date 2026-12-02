@@ -1,0 +1,8 @@
+__pycache__/
+*.py[code]
+.venv/
+venv/
+.vscode/
+.zed/
+Thumbs.db
+
