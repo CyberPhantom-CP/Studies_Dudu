@@ -1,6 +1,8 @@
 # Estudando para Desenvolvedor
 
-![Banner1](./images/banner1.png)
+<p align="center">
+    <img src="./images/banner1.png" alt="Banner1" width="400">
+</p>
 
 ## *Aqui mostrará no que estou estudando e no que já aprendi no momento durante, durante o ano *2027*, pois a meta será aprender o máximo que der dentro de **4 anos**.*
 
