@@ -1,6 +1,6 @@
 # Estudando para Desenvolvedor
 
-![Banner1](.\images\900x900_backgroud.png)
+![Banner1](./images/banner1.png)
 
 ## *Aqui mostrará no que estou estudando e no que já aprendi no momento durante, durante o ano *2027*, pois a meta será aprender o máximo que der dentro de **4 anos**.*
 
