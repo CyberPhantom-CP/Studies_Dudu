@@ -32,3 +32,7 @@ Links:
 - [Curso em Vídeo by Gustavo Guanabará - canal do YouTube](https://www.youtube.com/@cursoemvideo)
 - [Studies_Dudu (Twitch)](https://www.twitch.tv/studies_dudu): meu canal oficial, aonde transmitirei meus estudos, quem quiser ver ou conhecer mais.
 
+
+---
+* *Modificado: 02/12/2026*
+* &copy; 2026-2027. Todos os direitos reservados. Os banners, alguns elementos visuais e códigos deste repositório são de propeiedade exclusiva dos responsáveis e não podem ser reproduzidos ou redistribuídos sem autorização. 
