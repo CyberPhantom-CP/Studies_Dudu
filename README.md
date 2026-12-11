@@ -1,4 +1,4 @@
-# Estudando para Desenvolvedor
+# Estudando para Desenvolvedor - Leia mais abaixo
 
 <p align="center">
     <img src="./images/banner1.png" alt="Banner1" width="400">
@@ -70,5 +70,5 @@ Links:
 
 ---
 
-* *Modificado: 05/12/2026*
+* *Modificado: 10/12/2026*
 * &copy; 2026-2027. Todos os direitos reservados. Os banners, alguns elementos visuais e códigos deste repositório são de propeiedade exclusiva dos responsáveis e não podem ser reproduzidos ou redistribuídos sem autorização. 
