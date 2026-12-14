@@ -10,6 +10,7 @@
 
 * Lógicas de Programação.
 * Python (básico, intermediário e avançado).
+* Programação Orientada a Objetos (POO).
 * *Por enquanto é só.*
 
 ## *Cursos Concluídos*
