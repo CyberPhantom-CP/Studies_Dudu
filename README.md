@@ -4,7 +4,7 @@
     <img src="./images/banner1.png" alt="Banner1" width="1280">
 </p>
 
-## *Aqui mostrará no que estou estudando e no que já aprendi no momento durante, durante o ano *2027*, pois a meta será aprender o máximo que der dentro de **4 anos**.*
+## *Aqui mostrará sobre o que estou estudando e o que eu já aprendi, durante o ano *2027*, pois a meta será aprender o máximo que der dentro de **4 anos**.*
 
 ## *Listas do que vou estudar*
 
@@ -71,5 +71,5 @@ Links:
 
 ---
 
-* *Modificado: 14/12/2026*
+* *Modificado: 15/12/2026*
 * &copy; 2026-2027. Todos os direitos reservados. Os banners, alguns elementos visuais e códigos deste repositório são de propeiedade exclusiva dos responsáveis e não podem ser reproduzidos ou redistribuídos sem autorização. 
